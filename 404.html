@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page introuvable - Julian Seguin</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/styles.css?v=19">
+</head>
+
+<body class="page-404">
+    <main class="box-404">
+        <div class="win-bar"><span></span><span></span><span></span><em>erreur.js</em></div>
+        <pre class="code-404"><span class="c">// Oups, cette page n'existe pas.</span>
+<span class="k">const</span> page = <span class="f">trouverPage</span>(<span class="s">"<span id="chemin">/...</span>"</span>);
+<span class="c">// → Erreur 404 : page introuvable</span></pre>
+        <h1>404</h1>
+        <p>La page demandée n'existe pas ou a été déplacée.</p>
+        <a class="btn-404" href="/portfolio.html">Retour à l'accueil</a>
+        <div class="links-404">
+            <a href="/projects.html">Projets</a>
+            <a href="/synthese.html">Synthèse BTS</a>
+            <a href="/about.html">Sur moi</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+    </main>
+    <script>
+        document.getElementById("chemin").textContent = location.pathname;
+    </script>
+</body>
+
+</html>

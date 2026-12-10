@@ -1,0 +1,7 @@
+# Fichiers locaux, non publiés sur le site
+.claude/
+.vscode/
+_originaux/
+*.zip
+Thumbs.db
+desktop.ini

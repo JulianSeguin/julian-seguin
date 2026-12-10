@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - Julian Seguin</title>
+    <meta name="description" content="Les projets de Julian Seguin : All4Sport (site e-commerce React et Symfony), Vitality (application JavaFX de fiches de frais) et une couveuse connectée.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Julian Seguin - Portfolio">
+    <meta property="og:title" content="Projets - Julian Seguin">
+    <meta property="og:description" content="Les projets de Julian Seguin : All4Sport (site e-commerce React et Symfony), Vitality (application JavaFX de fiches de frais) et une couveuse connectée.">
+    <link rel="canonical" href="https://julian-seguin.netlify.app/projects.html">
+    <meta property="og:url" content="https://julian-seguin.netlify.app/projects.html">
+    <meta property="og:image" content="https://julian-seguin.netlify.app/img/apercu.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Julian Seguin, étudiant en BTS SIO option SLAM">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+    <link rel="stylesheet" href="styles.css?v=19">
+    <script src="script.js?v=4" defer></script>
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <a class="logo" href="portfolio.html">Julian <span>Seguin</span></a>
+            <p class="role">BTS SIO option SLAM<br>Lycée Dampierre, Valenciennes</p>
+            <nav>
+                <a href="portfolio.html">Accueil</a>
+                <a href="projects.html" class="active">Projets</a>
+                <a href="synthese.html">Synthèse BTS</a>
+                <a href="about.html">Sur moi</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="social">
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=julianseguin458@gmail.com"
+                    target="_blank" rel="noopener" title="Gmail"><img src="img/logos/gmail.svg" alt="Gmail"></a>
+                <a href="https://github.com/julianseguin" target="_blank" rel="noopener" title="GitHub"><img
+                        src="img/logos/github.svg" alt="GitHub"></a>
+                <a href="https://www.linkedin.com/in/julian-seguin-657705386/" target="_blank" rel="noopener"
+                    title="LinkedIn"><img src="img/logos/linkedin.svg" alt="LinkedIn"></a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header class="page-head">
+                <p class="kicker">Projets</p>
+                <h1>Ce que j'ai réalisé</h1>
+                <p class="lead">Les projets menés pendant ma formation, au lycée puis en BTS SIO.</p>
+            </header>
+
+            <section class="block project">
+                <h2>All4Sport, site e-commerce d'articles de sport</h2>
+                <p class="meta">BTS SIO 2<sup>e</sup> année · Atelier de professionnalisation (AP3) · Projet de groupe
+                </p>
+
+                <p>All4Sport est la boutique en ligne d'une enseigne d'articles de sport. Le client parcourt le
+                    catalogue, filtre les produits, remplit son panier, passe commande puis suit sa livraison depuis
+                    son espace personnel.</p>
+
+                <ul>
+                    <li><strong>Accueil</strong> : carrousel d'images, entrées Homme, Femme et Enfant, marques
+                        partenaires, sélection de produits et choix par sport (football, running, fitness,
+                        randonnée…).</li>
+                    <li><strong>Catalogue</strong> : filtres par type de produit, couleur, taille, marque et prix,
+                        tri des résultats et nombre de produits trouvés.</li>
+                    <li><strong>Recherche</strong> : une barre de recherche par produit, marque ou sport.</li>
+                    <li><strong>Fiche produit, panier et commande</strong> : le client choisit sa taille, ajoute
+                        l'article au panier et valide sa commande avec son adresse de livraison.</li>
+                    <li><strong>Espace client</strong> : informations du compte, changement de mot de passe,
+                        commandes en cours et passées.</li>
+                    <li><strong>Suivi d'une commande</strong> : détail des produits, quantités et sous-totaux,
+                        adresse de livraison et état de la commande (par exemple « Expédiée »).</li>
+                </ul>
+
+                <p><strong>Architecture</strong> : la partie visible du site est faite en React et découpée en
+                    composants (en-tête, pied de page, page d'accueil, catalogue, carte produit, panier…). Le
+                    back-end est fait avec Symfony : il gère les données dans une base MySQL avec Doctrine, et la
+                    structure de la base évolue grâce à des migrations versionnées.</p>
+
+                <div class="figures screens">
+                    <figure>
+                        <img width="800" height="431" loading="lazy" decoding="async" src="img/all4sport-accueil-sm.webp" alt="Page d'accueil du site All4Sport avec le carrousel"
+                            data-zoom="img/all4sport-accueil.webp">
+                        <figcaption>La page d'accueil : barre de recherche, menu par public et carrousel.</figcaption>
+                    </figure>
+                    <figure>
+                        <img width="800" height="431" loading="lazy" decoding="async" src="img/all4sport-catalogue-sm.webp"
+                            alt="Catalogue Homme du site All4Sport avec les filtres à gauche" data-zoom="img/all4sport-catalogue.webp">
+                        <figcaption>Le catalogue : filtres à gauche, tri et cartes produits.</figcaption>
+                    </figure>
+                    <figure>
+                        <img width="800" height="430" loading="lazy" decoding="async" src="img/all4sport-compte-sm.webp"
+                            alt="Espace client du site All4Sport avec les informations et les commandes" data-zoom="img/all4sport-compte.webp">
+                        <figcaption>L'espace client : informations du compte, mot de passe et suivi des
+                            commandes.</figcaption>
+                    </figure>
+                </div>
+
+                <ul class="tech">
+                    <li>React</li>
+                    <li>JavaScript</li>
+                    <li>PHP</li>
+                    <li>Symfony</li>
+                    <li>Doctrine</li>
+                    <li>MySQL</li>
+                </ul>
+            </section>
+
+            <section class="block project">
+                <h2>Vitality, application de gestion des fiches de frais</h2>
+                <p class="meta">BTS SIO 1<sup>re</sup> année · Atelier de professionnalisation (AP2) · Projet de groupe
+                </p>
+
+                <p>Vitality est une application de bureau qui gère les notes de frais des visiteurs d'une entreprise.
+                    Chaque mois, un visiteur déclare ce qu'il a dépensé pendant ses déplacements, puis un comptable
+                    contrôle la fiche et la fait rembourser.</p>
+
+                <p><strong>Mon rôle</strong> : dans une équipe de quatre, je me suis occupé du développement de
+                    l'interface utilisateur en JavaFX : les écrans de connexion, de saisie de la fiche, « Mes fiches »
+                    et les tableaux de bord visiteur et comptable. Les autres membres ont travaillé sur l'analyse du
+                    cahier des charges, la base de données et la connexion à MySQL. Le suivi des tâches se faisait
+                    sur Trello.</p>
+
+                <ul>
+                    <li><strong>Espace visiteur</strong> : le visiteur saisit ses frais forfaitaires (nuitées, repas,
+                        kilomètres) et ajoute ses dépenses hors forfait avec une date, une description et un montant.
+                        Les totaux et le remboursement se calculent automatiquement.</li>
+                    <li><strong>Historique</strong> : la page « Mes fiches » liste les mois précédents et affiche le
+                        détail de chaque fiche, avec un export en PDF.</li>
+                    <li><strong>Espace comptable</strong> : le comptable voit les fiches à traiter, les filtre par
+                        catégorie, prise en charge ou date, et les recherche par matricule.</li>
+                    <li><strong>Suivi d'une fiche</strong> : une fiche passe par plusieurs états (Créée, Clôturée,
+                        Validée, Mise en paiement, Remboursée). Chaque changement est enregistré dans un historique
+                        des modifications.</li>
+                    <li><strong>Mode test</strong> : on peut changer la date du système pour tester le passage d'un
+                        mois à l'autre et la clôture des fiches.</li>
+                </ul>
+
+                <div class="figures screens">
+                    <figure>
+                        <img width="800" height="408" loading="lazy" decoding="async" src="img/vitality-visiteur-sm.webp"
+                            alt="Écran de saisie de la fiche de frais côté visiteur dans Vitality" data-zoom="img/vitality-visiteur.webp">
+                        <figcaption>Côté visiteur : saisie de la fiche du mois, avec les frais forfaitaires, les
+                            dépenses hors forfait et le total à droite.</figcaption>
+                    </figure>
+                    <figure>
+                        <img width="800" height="413" loading="lazy" decoding="async" src="img/vitality-comptable-sm.webp"
+                            alt="Écran de validation d'une fiche de frais côté comptable dans Vitality" data-zoom="img/vitality-comptable.webp">
+                        <figcaption>Côté comptable : validation d'une fiche, avec les totaux et l'historique des
+                            changements d'état.</figcaption>
+                    </figure>
+                </div>
+
+                <ul class="tech">
+                    <li>Java 17</li>
+                    <li>JavaFX (FXML)</li>
+                    <li>Scene Builder</li>
+                    <li>MySQL / JDBC</li>
+                    <li>Maven</li>
+                    <li>Trello</li>
+                </ul>
+            </section>
+
+            <section class="block project">
+                <h2>Couveuse connectée</h2>
+                <p class="meta">Terminale STI2D · Projet de groupe</p>
+
+                <p>En terminale STI2D, nous avons conçu une couveuse connectée pour faire éclore des œufs de poule.
+                    Une poule couve ses œufs pendant environ 21 jours : la couveuse doit reproduire ces conditions de
+                    façon automatique, sans qu'on ait besoin de l'ouvrir.</p>
+
+                <ul>
+                    <li><strong>Température</strong> : elle doit rester autour de 37,5 °C. Un capteur mesure la
+                        température en continu et le chauffage s'allume ou s'éteint selon la valeur.</li>
+                    <li><strong>Humidité</strong> : environ 50 à 55 % pendant l'incubation, puis plus haute
+                        (65 à 70 %) les derniers jours pour aider le poussin à sortir de la coquille.</li>
+                    <li><strong>Retournement des œufs</strong> : les œufs sont posés sur des rouleaux entraînés par
+                        un moteur. En tournant, les rouleaux font pivoter les œufs plusieurs fois par jour pour que
+                        l'embryon ne colle pas à la coquille.</li>
+                    <li><strong>Suivi</strong> : la température et l'humidité sont relevées et affichées, ce qui
+                        permet de surveiller la couveuse et de réagir si une valeur sort de la bonne plage.</li>
+                </ul>
+
+                <div class="figures">
+                    <figure>
+                        <img width="800" height="800" loading="lazy" decoding="async" class="fit" src="img/couveuse-rouleaux-sm.webp"
+                            alt="Couveuse pour œufs de poule avec des rouleaux qui font tourner les œufs" data-zoom="img/couveuse-rouleaux.webp">
+                        <figcaption>Exemple de couveuse pour œufs de poule : les œufs reposent sur des rouleaux
+                            entraînés par des engrenages, le même principe que notre schéma. Photo : Okkobi.
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img width="440" height="327" loading="lazy" decoding="async" src="img/couveuse-connectee.webp"
+                            alt="Schéma de conception du système de retournement des œufs" data-zoom>
+                        <figcaption>Notre schéma de conception : les rouleaux qui portent les œufs, reliés à un moteur
+                            qui les fait tourner.</figcaption>
+                    </figure>
+                </div>
+
+                <ul class="tech">
+                    <li>Capteurs</li>
+                    <li>Moteur</li>
+                    <li>Objet connecté</li>
+                </ul>
+            </section>
+
+            <footer class="site-footer">© 2026 Julian Seguin</footer>
+        </main>
+    </div>
+</body>
+
+</html>
