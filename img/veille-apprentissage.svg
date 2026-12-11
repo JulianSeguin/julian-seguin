@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#ffffff"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Comment un bot apprend à jouer</text>
+  <text x="400" y="84" text-anchor="middle" font-size="18" fill="#475569">Apprentissage par renforcement (ex. : le bot Nexto)</text>
+
+  <!-- Bot -->
+  <rect x="290" y="120" width="220" height="96" rx="14" fill="#0f172a"/>
+  <text x="400" y="160" text-anchor="middle" font-size="24" font-weight="700" fill="#4ade80">Le bot (IA)</text>
+  <text x="400" y="190" text-anchor="middle" font-size="16" fill="#cbd5e1">choisit quoi faire</text>
+
+  <!-- Action -->
+  <rect x="540" y="262" width="220" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="650" y="300" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Action</text>
+  <text x="650" y="328" text-anchor="middle" font-size="16" fill="#475569">avancer, sauter, tirer</text>
+
+  <!-- Jeu -->
+  <rect x="290" y="404" width="220" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="400" y="442" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Le jeu</text>
+  <text x="400" y="470" text-anchor="middle" font-size="16" fill="#475569">partie simulée (RLGym)</text>
+
+  <!-- Récompense -->
+  <rect x="40" y="262" width="220" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="150" y="294" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Récompense</text>
+  <text x="150" y="320" text-anchor="middle" font-size="16" fill="#16a34a">but marqué : +1</text>
+  <text x="150" y="342" text-anchor="middle" font-size="16" fill="#dc2626">but encaissé : −1</text>
+
+  <!-- Flèches de la boucle -->
+  <path d="M510 180 Q620 190 640 256" fill="none" stroke="#16a34a" stroke-width="4" marker-end="url(#fl)"/>
+  <path d="M640 364 Q620 440 516 450" fill="none" stroke="#16a34a" stroke-width="4" marker-end="url(#fl)"/>
+  <path d="M290 450 Q180 440 160 364" fill="none" stroke="#16a34a" stroke-width="4" marker-end="url(#fl)"/>
+  <path d="M160 256 Q180 190 284 180" fill="none" stroke="#16a34a" stroke-width="4" marker-end="url(#fl)"/>
+
+  <!-- Centre -->
+  <text x="400" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Boucle répétée</text>
+  <text x="400" y="326" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">des milliers de fois</text>
+
+  <text x="400" y="560" text-anchor="middle" font-size="16" fill="#475569">À chaque partie, le bot garde ce qui rapporte des points et abandonne le reste.</text>
+</svg>

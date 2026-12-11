@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#ffffff"/>
+
+  <text x="400" y="52" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Une triche avec un second ordinateur</text>
+  <text x="400" y="84" text-anchor="middle" font-size="18" fill="#475569">Méthode utilisée sur les jeux de tir comme Valorant</text>
+
+  <!-- PC de jeu -->
+  <rect x="40" y="130" width="240" height="110" rx="14" fill="#0f172a"/>
+  <text x="160" y="176" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">PC de jeu</text>
+  <text x="160" y="206" text-anchor="middle" font-size="16" fill="#cbd5e1">surveillé par Vanguard</text>
+
+  <!-- Second PC -->
+  <rect x="520" y="130" width="240" height="110" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="172" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Second PC</text>
+  <text x="640" y="200" text-anchor="middle" font-size="16" fill="#475569">une IA repère</text>
+  <text x="640" y="222" text-anchor="middle" font-size="16" fill="#475569">les ennemis à l'écran</text>
+
+  <!-- Arduino -->
+  <rect x="280" y="370" width="240" height="110" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="400" y="412" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Carte Arduino</text>
+  <text x="400" y="440" text-anchor="middle" font-size="16" fill="#475569">branchée comme</text>
+  <text x="400" y="462" text-anchor="middle" font-size="16" fill="#475569">une vraie souris</text>
+
+  <!-- 1 : image -->
+  <line x1="286" y1="185" x2="512" y2="185" stroke="#dc2626" stroke-width="4" marker-end="url(#fr)"/>
+  <text x="400" y="170" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626">1. image du jeu (HDMI)</text>
+
+  <!-- 2 : ordre de visée -->
+  <line x1="610" y1="246" x2="490" y2="364" stroke="#dc2626" stroke-width="4" marker-end="url(#fr)"/>
+  <text x="572" y="318" font-size="16" font-weight="700" fill="#dc2626">2. ordre de visée</text>
+
+  <!-- 3 : faux mouvements -->
+  <line x1="310" y1="364" x2="190" y2="246" stroke="#dc2626" stroke-width="4" marker-end="url(#fr)"/>
+  <text x="228" y="318" text-anchor="end" font-size="16" font-weight="700" fill="#dc2626">3. faux mouvements</text>
+  <text x="228" y="340" text-anchor="end" font-size="16" font-weight="700" fill="#dc2626">de souris</text>
+
+  <text x="400" y="535" text-anchor="middle" font-size="16" fill="#475569">Le logiciel de triche ne tourne pas sur le PC de jeu, et l'Arduino</text>
+  <text x="400" y="559" text-anchor="middle" font-size="16" fill="#475569">se fait passer pour une souris : la triche est plus difficile à détecter.</text>
+</svg>
