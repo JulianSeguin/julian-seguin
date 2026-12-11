@@ -856,6 +856,17 @@ h1 {
     filter: brightness(1.1);
 }
 
+/* Photos de stage, dans la colonne de description */
+.figures.stage-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 16px 0 14px;
+    gap: 14px;
+}
+
+.figures.stage-photos figcaption {
+    font-size: .8rem;
+}
+
 /* Trois photos côte à côte (Sur moi > Centres d'intérêt) */
 .figures.trio {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1242,6 +1253,7 @@ h1 {
     .cv-wrap,
     .figures,
     .figures.trio,
+    .figures.stage-photos,
     .synth-info,
     .skills-detail {
         grid-template-columns: 1fr;
