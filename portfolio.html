@@ -230,7 +230,7 @@
                 </div>
             </section>
 
-            <section class="block">
+            <section class="block" id="veille">
                 <h2>Veille technologique : les bots créés par les joueurs dans les jeux vidéo</h2>
                 <p class="veille-maj">Mise à jour : décembre 2026</p>
                 <p>Dans les jeux en ligne comme Rocket League ou Valorant, certains joueurs programment leurs propres
@@ -248,7 +248,9 @@
                     l'anti-triche Easy Anti-Cheat obligatoire pour jouer en ligne sur PC, et des joueurs constatent
                     depuis la disparition des bots qui truquaient les parties classées. Sur Valorant, les tricheurs
                     utilisent des aimbots (visée automatique) et même des montages avec un second ordinateur qui
-                    analyse l'image du jeu et pilote la souris, par exemple grâce à une carte Arduino.</p>
+                    analyse l'image du jeu et pilote la souris, par exemple grâce à une carte Arduino. En décembre 2026, un joueur
+                    a même pris la tête de quatre classements du jeu de cartes Shadowverse: Worlds Beyond en trois jours
+                    avec une IA qu'il avait créée lui-même : son compte a été suspendu.</p>
                 <p><strong>La réponse des éditeurs.</strong> Riot Games protège Valorant avec Vanguard, un anti-triche
                     qui fonctionne au niveau du noyau du système et vérifie que l'ordinateur n'a pas été modifié. Le
                     studio indique bannir des milliers de tricheurs chaque jour. En mai 2026, une mise à jour de
@@ -274,8 +276,8 @@
                             de jeu.</figcaption>
                     </figure>
                 </div>
-                <h3 class="veille-sub">Articles de référence</h3>
-                <p>Les articles que j'ai lus pour suivre le sujet, du plus ancien au plus récent. Le titre est celui de
+                <h3 class="veille-sub" id="articles">Articles de référence</h3>
+                <p>Les articles que j'ai lus pour suivre le sujet, du plus récent au plus ancien. Le titre est celui de
                     l'article d'origine ; le résumé est le mien.</p>
                 <div class="veille-filters" role="group" aria-label="Filtrer les articles">
                     <button type="button" class="active" data-filter="all">Tous</button>
@@ -286,69 +288,58 @@
                 </div>
                 <ol class="timeline">
                     <li class="tl-month">
-                        <span class="tl-label">Août 2025</span>
-                        <ol class="tl-items">
-                            <li class="tl-card" data-tag="anti">
-                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2025-08-11">11 août 2025</time></div>
-                                <h4><a href="https://techcrunch.com/2025/08/11/electronic-arts-blocks-more-than-300000-attempts-to-cheat-after-launching-battlefield-6-beta/" target="_blank" rel="noopener" lang="en">Electronic Arts blocks more than 300,000 attempts to cheat after launching Battlefield 6 beta</a></h4>
-                                <p>Pendant les deux premiers jours de la bêta de Battlefield 6, l&#x27;anti-triche Javelin d&#x27;EA a bloqué 330 000 tentatives de triche ou de modification de l&#x27;anti-triche. Les joueurs ont signalé 104 000 tricheurs potentiels.</p>
-                                <div class="tl-foot"><span>TechCrunch · EN</span><a href="https://techcrunch.com/2025/08/11/electronic-arts-blocks-more-than-300000-attempts-to-cheat-after-launching-battlefield-6-beta/" target="_blank" rel="noopener" aria-label="Lire l'article de TechCrunch">Lire l'article ↗</a></div>
-                            </li>
-                        </ol>
-                    </li>
-                    <li class="tl-month">
-                        <span class="tl-label">Décembre 2025</span>
-                        <ol class="tl-items">
-                            <li class="tl-card" data-tag="anti">
-                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2025-12-01">1er déc. 2025</time></div>
-                                <h4><a href="https://www.videogameschronicle.com/news/only-2-of-battlefield-6-matches-during-launch-week-were-affected-by-cheaters-ea-claims" target="_blank" rel="noopener" lang="en">Only 2% of Battlefield 6 matches during launch week were affected by cheaters, EA claims</a></h4>
-                                <p>EA mesure la part des parties touchées par au moins un tricheur : environ 2 % la semaine du lancement. 2,39 millions de tentatives ont été bloquées et 183 des 190 logiciels de triche suivis ont été perturbés ou fermés.</p>
-                                <div class="tl-foot"><span>Video Games Chronicle · EN</span><a href="https://www.videogameschronicle.com/news/only-2-of-battlefield-6-matches-during-launch-week-were-affected-by-cheaters-ea-claims" target="_blank" rel="noopener" aria-label="Lire l'article de Video Games Chronicle">Lire l'article ↗</a></div>
-                            </li>
-                            <li class="tl-card" data-tag="etudes">
-                                <div class="tl-top"><span class="tl-tag etudes">Études</span><time datetime="2025-12-24">24 déc. 2025</time></div>
-                                <h4><a href="https://arxiv.org/abs/2512.21377" target="_blank" rel="noopener" lang="en">A Systematic Review of Technical Defenses Against Software-Based Cheating in Online Multiplayer Games</a></h4>
-                                <p>Une revue scientifique qui compare quatre familles de protections : détection côté serveur, protection du client, anti-triche au niveau du noyau et environnements matériels sécurisés. Elle les évalue selon l&#x27;efficacité, le coût en performances et la vie privée.</p>
-                                <div class="tl-foot"><span>arXiv (article scientifique) · EN</span><a href="https://arxiv.org/abs/2512.21377" target="_blank" rel="noopener" aria-label="Lire l'article de arXiv (article scientifique)">Lire l'article ↗</a></div>
-                            </li>
-                        </ol>
-                    </li>
-                    <li class="tl-month">
-                        <span class="tl-label">Février 2026</span>
-                        <ol class="tl-items">
-                            <li class="tl-card" data-tag="materiel">
-                                <div class="tl-top"><span class="tl-tag materiel">Triche matérielle</span><time datetime="2026-02-02">2 févr. 2026</time></div>
-                                <h4><a href="https://www.callofduty.com/blog/2026/02/call-of-duty-black-ops-7-ricochet-anti-cheat-season-02" target="_blank" rel="noopener" lang="en">RICOCHET Anti-Cheat Update – Season 02</a></h4>
-                                <p>Activision s&#x27;attaque aux boîtiers Cronus Zen et XIM Matrix, qui modifient les commandes pour obtenir une visée et un contrôle du recul « parfaits ». La détection analyse le comportement des commandes (rythme, régularité) plutôt que l&#x27;appareil branché.</p>
-                                <div class="tl-foot"><span>Call of Duty (Activision) · EN</span><a href="https://www.callofduty.com/blog/2026/02/call-of-duty-black-ops-7-ricochet-anti-cheat-season-02" target="_blank" rel="noopener" aria-label="Lire l'article de Call of Duty (Activision)">Lire l'article ↗</a></div>
-                            </li>
-                            <li class="tl-card" data-tag="anti">
-                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-02-04">4 févr. 2026</time></div>
-                                <h4><a href="https://www.pcgamer.com/games/fps/battlefield-6s-javelin-anti-cheat-stopped-over-580-000-cheating-attempts-over-the-course-of-just-one-month/" target="_blank" rel="noopener" lang="en">Battlefield 6&#x27;s Javelin anti-cheat stopped over 580,000 cheating attempts over the course of just one month</a></h4>
-                                <p>En décembre 2025, Javelin a empêché 580 389 tentatives de triche. La part de parties touchées a varié entre 2 % et 3 %, et 206 des 224 programmes ou matériels de triche suivis ont connu des pannes ou ont fermé.</p>
-                                <div class="tl-foot"><span>PC Gamer · EN</span><a href="https://www.pcgamer.com/games/fps/battlefield-6s-javelin-anti-cheat-stopped-over-580-000-cheating-attempts-over-the-course-of-just-one-month/" target="_blank" rel="noopener" aria-label="Lire l'article de PC Gamer">Lire l'article ↗</a></div>
-                            </li>
-                        </ol>
-                    </li>
-                    <li class="tl-month">
-                        <span class="tl-label">Avril 2026</span>
+                        <span class="tl-label">Décembre 2026</span>
                         <ol class="tl-items">
                             <li class="tl-card" data-tag="bots">
-                                <div class="tl-top"><span class="tl-tag bots">Bots &amp; IA</span><time datetime="2026-04-29">29 avr. 2026</time></div>
-                                <h4><a href="https://www.pcgamer.com/games/easy-anti-cheat-arrives-in-rocket-league-and-marks-the-end-of-the-games-most-popular-mod-the-right-time-to-bring-things-to-a-close/" target="_blank" rel="noopener" lang="en">Easy Anti-Cheat arrives in Rocket League and marks the end of the game&#x27;s most popular mod</a></h4>
-                                <p>Easy Anti-Cheat devient obligatoire pour jouer en ligne à Rocket League sur PC, avec l&#x27;objectif de mettre fin aux bots en partie classée. Des joueurs rapportent la disparition des bots de « win trading ». Le mod BakkesMod s&#x27;arrête.</p>
-                                <div class="tl-foot"><span>PC Gamer · EN</span><a href="https://www.pcgamer.com/games/easy-anti-cheat-arrives-in-rocket-league-and-marks-the-end-of-the-games-most-popular-mod-the-right-time-to-bring-things-to-a-close/" target="_blank" rel="noopener" aria-label="Lire l'article de PC Gamer">Lire l'article ↗</a></div>
+                                <div class="tl-top"><span class="tl-tag bots">Bots &amp; IA</span><time datetime="2026-12-10">10 déc. 2026</time></div>
+                                <h4><a href="https://automaton-media.com/en/news/following-ai-cheating-incident-cygames-to-reconsider-online-tournaments-and-possibly-reduce-cash-prizes-for-shadowverse-worlds-beyond/" target="_blank" rel="noopener" lang="en">Following AI cheating incident, Cygames to reconsider online tournaments and possibly reduce cash prizes for Shadowverse: Worlds Beyond</a></h4>
+                                <p>Un joueur a pris la tête de quatre classements sur sept en trois jours grâce à une IA qu'il avait créée lui-même. L'éditeur Cygames a suspendu son compte, interdit toute automatisation et va revoir ses tournois en ligne prévus à partir de 2027.</p>
+                                <div class="tl-foot"><span>Automaton · EN</span><a href="https://automaton-media.com/en/news/following-ai-cheating-incident-cygames-to-reconsider-online-tournaments-and-possibly-reduce-cash-prizes-for-shadowverse-worlds-beyond/" target="_blank" rel="noopener" aria-label="Lire l'article de Automaton">Lire l'article ↗</a></div>
                             </li>
                         </ol>
                     </li>
                     <li class="tl-month">
-                        <span class="tl-label">Mai 2026</span>
+                        <span class="tl-label">Novembre 2026</span>
                         <ol class="tl-items">
-                            <li class="tl-card" data-tag="materiel">
-                                <div class="tl-top"><span class="tl-tag materiel">Triche matérielle</span><time datetime="2026-05-23">23 mai 2026</time></div>
-                                <h4><a href="https://www.tomshardware.com/software/valorant-dev-bans-players-who-spent-usd6-000-on-cheats-then-trolls-them-on-social-media-studio-tweets-congrats-to-the-owners-of-a-brand-new-usd6k-paperweight" target="_blank" rel="noopener" lang="en">Valorant anti-cheat update soft-bricks $6,000 cheating hardware</a></h4>
-                                <p>Vanguard bloque les cartes DMA : un second ordinateur lit la mémoire du jeu et un boîtier KMBox imite le clavier et la souris. Ces montages, jusqu&#x27;à 6 000 dollars, deviennent inutilisables sur le PC de jeu.</p>
-                                <div class="tl-foot"><span>Tom&#x27;s Hardware · EN</span><a href="https://www.tomshardware.com/software/valorant-dev-bans-players-who-spent-usd6-000-on-cheats-then-trolls-them-on-social-media-studio-tweets-congrats-to-the-owners-of-a-brand-new-usd6k-paperweight" target="_blank" rel="noopener" aria-label="Lire l'article de Tom&#x27;s Hardware">Lire l'article ↗</a></div>
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-11-25">25 nov. 2026</time></div>
+                                <h4><a href="https://www.menow.fr/apex-legends-javelin-bannissement-une-partie-bilan/" target="_blank" rel="noopener">Apex Legends : certains tricheurs sont désormais bannis en une partie, selon Respawn</a></h4>
+                                <p>Avec l'anti-triche Javelin, un tricheur repéré peut être exclu en une seule partie, contre jusqu'à quatre heures avant. Respawn reconnaît aussi environ 1 000 bannissements injustifiés, annulés depuis.</p>
+                                <div class="tl-foot"><span>MeNow · FR</span><a href="https://www.menow.fr/apex-legends-javelin-bannissement-une-partie-bilan/" target="_blank" rel="noopener" aria-label="Lire l'article de MeNow">Lire l'article ↗</a></div>
+                            </li>
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-11-11">11 nov. 2026</time></div>
+                                <h4><a href="https://www.fpsnews.net/wardogs/wardogs-plus-de-185-000-comptes-bannis-bulkhead-detaille-son-anti-triche/" target="_blank" rel="noopener">WarDogs : plus de 185 000 comptes bannis, BULKHEAD détaille son anti-triche</a></h4>
+                                <p>Le studio compare les mouvements réels de la souris aux données du serveur. Chaque nouvelle règle est d'abord testée en bannissement simulé, puis vérifiée sur des replays, pour éviter de sanctionner des joueurs honnêtes.</p>
+                                <div class="tl-foot"><span>FPSNews · FR</span><a href="https://www.fpsnews.net/wardogs/wardogs-plus-de-185-000-comptes-bannis-bulkhead-detaille-son-anti-triche/" target="_blank" rel="noopener" aria-label="Lire l'article de FPSNews">Lire l'article ↗</a></div>
+                            </li>
+                        </ol>
+                    </li>
+                    <li class="tl-month">
+                        <span class="tl-label">Septembre 2026</span>
+                        <ol class="tl-items">
+                            <li class="tl-card" data-tag="etudes">
+                                <div class="tl-top"><span class="tl-tag etudes">Études</span><time datetime="2026-09-17">17 sept. 2026</time></div>
+                                <h4><a href="https://gamewave.fr/actualites/plus-de-la-moitie-des-studios-de-jeux-video-perdent-de-l-argent-a-cause-de-la-triche/" target="_blank" rel="noopener">Plus de la moitié des studios de jeux vidéo perdent de l&#x27;argent à cause de la triche</a></h4>
+                                <p>Selon une étude d&#x27;Anybrain auprès de 250 studios, 51 % ont perdu des joueurs ou des revenus à cause de la triche. L&#x27;intelligence artificielle et le matériel bon marché rendent la triche plus accessible que jamais.</p>
+                                <div class="tl-foot"><span>Gamewave · FR</span><a href="https://gamewave.fr/actualites/plus-de-la-moitie-des-studios-de-jeux-video-perdent-de-l-argent-a-cause-de-la-triche/" target="_blank" rel="noopener" aria-label="Lire l'article de Gamewave">Lire l'article ↗</a></div>
+                            </li>
+                        </ol>
+                    </li>
+                    <li class="tl-month">
+                        <span class="tl-label">Juillet 2026</span>
+                        <ol class="tl-items">
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-07-29">29 juil. 2026</time></div>
+                                <h4><a href="https://www.techtimes.com/articles/322114/20260729/valve-closes-cs2-vacnet-bypass-that-let-rage-cheats-evade-ai-detection-months.htm" target="_blank" rel="noopener" lang="en">Valve Closes CS2 VACnet Bypass That Let Rage Cheats Evade AI Detection for Months</a></h4>
+                                <p>VACnet, l&#x27;intelligence artificielle de Valve qui repère les tricheurs depuis le serveur sur Counter-Strike 2, pouvait être contournée depuis des mois. Le correctif du 29 juillet 2026 empêche les tricheurs d&#x27;échapper à son analyse.</p>
+                                <div class="tl-foot"><span>Tech Times · EN</span><a href="https://www.techtimes.com/articles/322114/20260729/valve-closes-cs2-vacnet-bypass-that-let-rage-cheats-evade-ai-detection-months.htm" target="_blank" rel="noopener" aria-label="Lire l'article de Tech Times">Lire l'article ↗</a></div>
+                            </li>
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-07-22">22 juil. 2026</time></div>
+                                <h4><a href="https://www.gamesradar.com/games/call-of-duty/call-of-duty-black-ops-7-expands-ricochet-anti-cheat-to-combat-exploits-in-ranked-after-banning-over-263-000-cheaters-already-this-year/" target="_blank" rel="noopener" lang="en">Call of Duty: Black Ops 7 expands Ricochet anti-cheat to combat exploits in Ranked</a></h4>
+                                <p>Ricochet a banni plus de 293 000 comptes de janvier à juin 2026. Seulement 0,11 % des sanctions viennent de vidéos publiées par les joueurs : le reste repose sur les données de détection, les enquêtes et les signalements.</p>
+                                <div class="tl-foot"><span>GamesRadar+ · EN</span><a href="https://www.gamesradar.com/games/call-of-duty/call-of-duty-black-ops-7-expands-ricochet-anti-cheat-to-combat-exploits-in-ranked-after-banning-over-263-000-cheaters-already-this-year/" target="_blank" rel="noopener" aria-label="Lire l'article de GamesRadar+">Lire l'article ↗</a></div>
                             </li>
                         </ol>
                     </li>
@@ -364,30 +355,69 @@
                         </ol>
                     </li>
                     <li class="tl-month">
-                        <span class="tl-label">Juillet 2026</span>
+                        <span class="tl-label">Mai 2026</span>
                         <ol class="tl-items">
-                            <li class="tl-card" data-tag="anti">
-                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-07-22">22 juil. 2026</time></div>
-                                <h4><a href="https://www.gamesradar.com/games/call-of-duty/call-of-duty-black-ops-7-expands-ricochet-anti-cheat-to-combat-exploits-in-ranked-after-banning-over-263-000-cheaters-already-this-year/" target="_blank" rel="noopener" lang="en">Call of Duty: Black Ops 7 expands Ricochet anti-cheat to combat exploits in Ranked</a></h4>
-                                <p>Ricochet a banni plus de 293 000 comptes de janvier à juin 2026. Seulement 0,11 % des sanctions viennent de vidéos publiées par les joueurs : le reste repose sur les données de détection, les enquêtes et les signalements.</p>
-                                <div class="tl-foot"><span>GamesRadar+ · EN</span><a href="https://www.gamesradar.com/games/call-of-duty/call-of-duty-black-ops-7-expands-ricochet-anti-cheat-to-combat-exploits-in-ranked-after-banning-over-263-000-cheaters-already-this-year/" target="_blank" rel="noopener" aria-label="Lire l'article de GamesRadar+">Lire l'article ↗</a></div>
-                            </li>
-                            <li class="tl-card" data-tag="anti">
-                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-07-29">29 juil. 2026</time></div>
-                                <h4><a href="https://www.techtimes.com/articles/322114/20260729/valve-closes-cs2-vacnet-bypass-that-let-rage-cheats-evade-ai-detection-months.htm" target="_blank" rel="noopener" lang="en">Valve Closes CS2 VACnet Bypass That Let Rage Cheats Evade AI Detection for Months</a></h4>
-                                <p>VACnet, l&#x27;intelligence artificielle de Valve qui repère les tricheurs depuis le serveur sur Counter-Strike 2, pouvait être contournée depuis des mois. Le correctif du 29 juillet 2026 empêche les tricheurs d&#x27;échapper à son analyse.</p>
-                                <div class="tl-foot"><span>Tech Times · EN</span><a href="https://www.techtimes.com/articles/322114/20260729/valve-closes-cs2-vacnet-bypass-that-let-rage-cheats-evade-ai-detection-months.htm" target="_blank" rel="noopener" aria-label="Lire l'article de Tech Times">Lire l'article ↗</a></div>
+                            <li class="tl-card" data-tag="materiel">
+                                <div class="tl-top"><span class="tl-tag materiel">Triche matérielle</span><time datetime="2026-05-23">23 mai 2026</time></div>
+                                <h4><a href="https://www.tomshardware.com/software/valorant-dev-bans-players-who-spent-usd6-000-on-cheats-then-trolls-them-on-social-media-studio-tweets-congrats-to-the-owners-of-a-brand-new-usd6k-paperweight" target="_blank" rel="noopener" lang="en">Valorant anti-cheat update soft-bricks $6,000 cheating hardware</a></h4>
+                                <p>Vanguard bloque les cartes DMA : un second ordinateur lit la mémoire du jeu et un boîtier KMBox imite le clavier et la souris. Ces montages, jusqu&#x27;à 6 000 dollars, deviennent inutilisables sur le PC de jeu.</p>
+                                <div class="tl-foot"><span>Tom&#x27;s Hardware · EN</span><a href="https://www.tomshardware.com/software/valorant-dev-bans-players-who-spent-usd6-000-on-cheats-then-trolls-them-on-social-media-studio-tweets-congrats-to-the-owners-of-a-brand-new-usd6k-paperweight" target="_blank" rel="noopener" aria-label="Lire l'article de Tom&#x27;s Hardware">Lire l'article ↗</a></div>
                             </li>
                         </ol>
                     </li>
                     <li class="tl-month">
-                        <span class="tl-label">Septembre 2026</span>
+                        <span class="tl-label">Avril 2026</span>
+                        <ol class="tl-items">
+                            <li class="tl-card" data-tag="bots">
+                                <div class="tl-top"><span class="tl-tag bots">Bots &amp; IA</span><time datetime="2026-04-29">29 avr. 2026</time></div>
+                                <h4><a href="https://www.pcgamer.com/games/easy-anti-cheat-arrives-in-rocket-league-and-marks-the-end-of-the-games-most-popular-mod-the-right-time-to-bring-things-to-a-close/" target="_blank" rel="noopener" lang="en">Easy Anti-Cheat arrives in Rocket League and marks the end of the game&#x27;s most popular mod</a></h4>
+                                <p>Easy Anti-Cheat devient obligatoire pour jouer en ligne à Rocket League sur PC, avec l&#x27;objectif de mettre fin aux bots en partie classée. Des joueurs rapportent la disparition des bots de « win trading ». Le mod BakkesMod s&#x27;arrête.</p>
+                                <div class="tl-foot"><span>PC Gamer · EN</span><a href="https://www.pcgamer.com/games/easy-anti-cheat-arrives-in-rocket-league-and-marks-the-end-of-the-games-most-popular-mod-the-right-time-to-bring-things-to-a-close/" target="_blank" rel="noopener" aria-label="Lire l'article de PC Gamer">Lire l'article ↗</a></div>
+                            </li>
+                        </ol>
+                    </li>
+                    <li class="tl-month">
+                        <span class="tl-label">Février 2026</span>
+                        <ol class="tl-items">
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2026-02-04">4 févr. 2026</time></div>
+                                <h4><a href="https://www.pcgamer.com/games/fps/battlefield-6s-javelin-anti-cheat-stopped-over-580-000-cheating-attempts-over-the-course-of-just-one-month/" target="_blank" rel="noopener" lang="en">Battlefield 6&#x27;s Javelin anti-cheat stopped over 580,000 cheating attempts over the course of just one month</a></h4>
+                                <p>En décembre 2025, Javelin a empêché 580 389 tentatives de triche. La part de parties touchées a varié entre 2 % et 3 %, et 206 des 224 programmes ou matériels de triche suivis ont connu des pannes ou ont fermé.</p>
+                                <div class="tl-foot"><span>PC Gamer · EN</span><a href="https://www.pcgamer.com/games/fps/battlefield-6s-javelin-anti-cheat-stopped-over-580-000-cheating-attempts-over-the-course-of-just-one-month/" target="_blank" rel="noopener" aria-label="Lire l'article de PC Gamer">Lire l'article ↗</a></div>
+                            </li>
+                            <li class="tl-card" data-tag="materiel">
+                                <div class="tl-top"><span class="tl-tag materiel">Triche matérielle</span><time datetime="2026-02-02">2 févr. 2026</time></div>
+                                <h4><a href="https://www.callofduty.com/blog/2026/02/call-of-duty-black-ops-7-ricochet-anti-cheat-season-02" target="_blank" rel="noopener" lang="en">RICOCHET Anti-Cheat Update – Season 02</a></h4>
+                                <p>Activision s&#x27;attaque aux boîtiers Cronus Zen et XIM Matrix, qui modifient les commandes pour obtenir une visée et un contrôle du recul « parfaits ». La détection analyse le comportement des commandes (rythme, régularité) plutôt que l&#x27;appareil branché.</p>
+                                <div class="tl-foot"><span>Call of Duty (Activision) · EN</span><a href="https://www.callofduty.com/blog/2026/02/call-of-duty-black-ops-7-ricochet-anti-cheat-season-02" target="_blank" rel="noopener" aria-label="Lire l'article de Call of Duty (Activision)">Lire l'article ↗</a></div>
+                            </li>
+                        </ol>
+                    </li>
+                    <li class="tl-month">
+                        <span class="tl-label">Décembre 2025</span>
                         <ol class="tl-items">
                             <li class="tl-card" data-tag="etudes">
-                                <div class="tl-top"><span class="tl-tag etudes">Études</span><time datetime="2026-09-17">17 sept. 2026</time></div>
-                                <h4><a href="https://gamewave.fr/actualites/plus-de-la-moitie-des-studios-de-jeux-video-perdent-de-l-argent-a-cause-de-la-triche/" target="_blank" rel="noopener">Plus de la moitié des studios de jeux vidéo perdent de l&#x27;argent à cause de la triche</a></h4>
-                                <p>Selon une étude d&#x27;Anybrain auprès de 250 studios, 51 % ont perdu des joueurs ou des revenus à cause de la triche. L&#x27;intelligence artificielle et le matériel bon marché rendent la triche plus accessible que jamais.</p>
-                                <div class="tl-foot"><span>Gamewave · FR</span><a href="https://gamewave.fr/actualites/plus-de-la-moitie-des-studios-de-jeux-video-perdent-de-l-argent-a-cause-de-la-triche/" target="_blank" rel="noopener" aria-label="Lire l'article de Gamewave">Lire l'article ↗</a></div>
+                                <div class="tl-top"><span class="tl-tag etudes">Études</span><time datetime="2025-12-24">24 déc. 2025</time></div>
+                                <h4><a href="https://arxiv.org/abs/2512.21377" target="_blank" rel="noopener" lang="en">A Systematic Review of Technical Defenses Against Software-Based Cheating in Online Multiplayer Games</a></h4>
+                                <p>Une revue scientifique qui compare quatre familles de protections : détection côté serveur, protection du client, anti-triche au niveau du noyau et environnements matériels sécurisés. Elle les évalue selon l&#x27;efficacité, le coût en performances et la vie privée.</p>
+                                <div class="tl-foot"><span>arXiv (article scientifique) · EN</span><a href="https://arxiv.org/abs/2512.21377" target="_blank" rel="noopener" aria-label="Lire l'article de arXiv (article scientifique)">Lire l'article ↗</a></div>
+                            </li>
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2025-12-01">1er déc. 2025</time></div>
+                                <h4><a href="https://www.videogameschronicle.com/news/only-2-of-battlefield-6-matches-during-launch-week-were-affected-by-cheaters-ea-claims" target="_blank" rel="noopener" lang="en">Only 2% of Battlefield 6 matches during launch week were affected by cheaters, EA claims</a></h4>
+                                <p>EA mesure la part des parties touchées par au moins un tricheur : environ 2 % la semaine du lancement. 2,39 millions de tentatives ont été bloquées et 183 des 190 logiciels de triche suivis ont été perturbés ou fermés.</p>
+                                <div class="tl-foot"><span>Video Games Chronicle · EN</span><a href="https://www.videogameschronicle.com/news/only-2-of-battlefield-6-matches-during-launch-week-were-affected-by-cheaters-ea-claims" target="_blank" rel="noopener" aria-label="Lire l'article de Video Games Chronicle">Lire l'article ↗</a></div>
+                            </li>
+                        </ol>
+                    </li>
+                    <li class="tl-month">
+                        <span class="tl-label">Août 2025</span>
+                        <ol class="tl-items">
+                            <li class="tl-card" data-tag="anti">
+                                <div class="tl-top"><span class="tl-tag anti">Anti-triche</span><time datetime="2025-08-11">11 août 2025</time></div>
+                                <h4><a href="https://techcrunch.com/2025/08/11/electronic-arts-blocks-more-than-300000-attempts-to-cheat-after-launching-battlefield-6-beta/" target="_blank" rel="noopener" lang="en">Electronic Arts blocks more than 300,000 attempts to cheat after launching Battlefield 6 beta</a></h4>
+                                <p>Pendant les deux premiers jours de la bêta de Battlefield 6, l&#x27;anti-triche Javelin d&#x27;EA a bloqué 330 000 tentatives de triche ou de modification de l&#x27;anti-triche. Les joueurs ont signalé 104 000 tricheurs potentiels.</p>
+                                <div class="tl-foot"><span>TechCrunch · EN</span><a href="https://techcrunch.com/2025/08/11/electronic-arts-blocks-more-than-300000-attempts-to-cheat-after-launching-battlefield-6-beta/" target="_blank" rel="noopener" aria-label="Lire l'article de TechCrunch">Lire l'article ↗</a></div>
                             </li>
                         </ol>
                     </li>
@@ -406,11 +436,11 @@
             <section class="block">
                 <h2>Mon CV</h2>
                 <div class="cv-wrap">
-                    <img width="1000" height="1414" loading="lazy" decoding="async" class="cv" src="img/cv-julian-sm.webp?v=4" alt="CV de Julian Seguin" data-zoom="img/cv-julian.webp?v=4">
+                    <img width="1000" height="1414" loading="lazy" decoding="async" class="cv" src="img/cv-julian-sm.webp?v=5" alt="CV de Julian Seguin" data-zoom="img/cv-julian.webp?v=5">
                     <div>
-                        <p>Mon CV résume ma formation, mes compétences et mes centres d'intérêt.</p>
+                        <p>Mon CV résume ma formation, mes stages, mes projets et mes compétences.</p>
                         <p class="note">Cliquez sur l'image pour l'agrandir.</p>
-                        <a class="link-btn" href="CV-Julian-Seguin.pdf?v=4" download>Télécharger le CV (PDF)</a>
+                        <a class="link-btn" href="CV-Julian-Seguin.pdf?v=5" download>Télécharger le CV (PDF)</a>
                     </div>
                 </div>
             </section>
